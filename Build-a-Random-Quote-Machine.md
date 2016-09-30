@@ -6,6 +6,7 @@ html | javascript  | css
 ------------ | ------------- | ------------
 ```<h1>title</h1>```| Content cell 2 | Content cell 3
 ```<div class="quoteContainer"></div>``` | Content column 2 | Content column 3
+```<buttom class="but"></buttom>``` | Content column 2 | Content column 3
 
 #### Learning|知新
 I could use a quote API to imput the quotes' data, or create a parameter to hold the JSON string in <script> tag. 

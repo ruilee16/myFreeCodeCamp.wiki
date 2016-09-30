@@ -4,7 +4,9 @@ Build a web page that could get random quotes from a database. Here are some exa
 #### Notes|思路
 html | javascript  | css
 ------------ | ------------- | ------------
-iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii | Content cell 2 | Content cell 3
+```javascript
+dfbaa
+```| Content cell 2 | Content cell 3
 Content column 1 | Content column 2 | Content column 3
 
 #### Learning|知新

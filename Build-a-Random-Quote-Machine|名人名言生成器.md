@@ -1,4 +1,4 @@
-#Build a Random Quote Machine
+#Build a Random Quote Machine|名人名言生成器
 #### Objective|目标
 Build a web page that could get random quotes from a database. Here are some examples:[FCC:Random Quote Machine](https://codepen.io/FreeCodeCamp/full/ONjoLe/)
 #### Notes|思路

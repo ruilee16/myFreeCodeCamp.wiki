@@ -23,4 +23,5 @@ I could use a quote API to imput the quotes' data, or create a parameter to hold
 * 学会选择字体及配色。Font and color
 
 #####references|参考
-[Ziplin Build a random quote machine](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Random-Quote-Machine)
+*[Ziplin Build a random quote machine](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Random-Quote-Machine)
+* add icon to ```<html>``` document (w3school)[http://www.w3schools.com/icons/fontawesome_icons_brand.asp].

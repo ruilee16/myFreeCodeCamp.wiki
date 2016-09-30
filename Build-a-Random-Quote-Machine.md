@@ -16,6 +16,7 @@ I could use a quote API to imput the quotes' data, or create a parameter to hold
 * 用jQuery写的函数可以放在html文件外部么？
 * 如何使用API?
 * JSON 数据的读取与处理。
+* 学会选择字体及配色。Font and color
 
 #####references|参考
 [Ziplin Build a random quote machine](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Random-Quote-Machine)

@@ -4,9 +4,9 @@ Build a web page that could get random quotes from a database. Here are some exa
 #### Notes|思路
 html | javascript  | css
 ------------ | ------------- | ------------
-```<h1>title</h1>```| Content cell 2 | Content cell 3
-```<div class="quoteContainer"></div>``` | Content column 2 | Content column 3
-```<buttom class="but"></buttom>``` | Content column 2 | Content column 3
+```<h1>title</h1>```| ```function getQuote(){}``` | Content cell 3
+```<div class="quoteContainer"></div>``` | ```var quotes=[{},{}...]``` | Content column 3
+```<button class="but" onclick="getQuote()"></button>``` |  | Content column 3
 ps:
 1.可以用外部API引用名言，也可以自己创建一个名言库。
 #### Learning|知新

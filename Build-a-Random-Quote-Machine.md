@@ -15,5 +15,6 @@ I could use a quote API to imput the quotes' data, or create a parameter to hold
 * ```$(document).ready()```。
 * 用jQuery写的函数可以放在html文件外部么？
 * 如何使用API?
+
 #####references|参考
 [Ziplin Build a random quote machine](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Random-Quote-Machine)

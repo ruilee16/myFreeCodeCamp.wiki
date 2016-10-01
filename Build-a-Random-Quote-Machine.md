@@ -21,7 +21,10 @@ I could use a quote API to imput the quotes' data, or create a parameter to hold
 * 如何使用API?
 * JSON 数据的读取与处理。
 * 学会选择字体及配色。Font and color
+* 怎么把twitter功能加到我的文档里？
 
 #####references|参考
 * [Ziplin Build a random quote machine](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Random-Quote-Machine).Ziplin的名言生成器
 * add icon to ```<html>``` document [w3school](http://www.w3schools.com/icons/fontawesome_icons_brand.asp).添加社交媒体的标签
+* tweet out: using onclick()+window.open()/using <a></a>+$(this).attr('href','...')
+

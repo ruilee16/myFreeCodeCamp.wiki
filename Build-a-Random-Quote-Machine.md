@@ -8,9 +8,9 @@ Build a web page that could get random quotes from a database. Here are some exa
 #### Notes|思路
 html | javascript  | css
 ------------ | ------------- | ------------
-```<h1>title</h1>```| ```function getQuote(){}``` | Content cell 3
-```<div class="quoteContainer"></div>``` | ```var quotes=[{},{}...]``` | Content column 3
-```<button class="but" onclick="getQuote()"></button>``` |  | Content column 3
+```<h1>title</h1>```| ```function getQuote(){}``` | 1.position
+```<div class="quoteContainer"></div>``` | ```var quotes=[{},{}...]``` | 2.backgroun-color changing and animation
+```<button class="but" onclick="getQuote()"></button>``` |  | 3.
 ps:
 1.可以用外部API引用名言，也可以自己创建一个名言库。
 #### Learning|知新
@@ -22,6 +22,7 @@ I could use a quote API to imput the quotes' data, or create a parameter to hold
 * JSON 数据的读取与处理。
 * 学会选择字体及配色。Font and color
 * 怎么把twitter功能加到我的文档里？
+* 如何使用css给网页添加动画效果？用html 或者 javascript呢？
 
 #####references|参考
 * [Ziplin Build a random quote machine](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Random-Quote-Machine).Ziplin的名言生成器

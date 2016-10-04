@@ -13,7 +13,7 @@ html | javascript  | css
 ```<div class="quoteContainer"></div>``` | ```var quotes=[{},{}...]``` | 2.backgroun-color changing and animation
 ```<button class="but" onclick="getQuote()"></button>``` |  | 3.
 ps:
-1.可以用外部API引用名言，也可以自己创建一个名言库。
+1.using [local weather API](https://openweathermap.org/current#geo) to get the weather data。
 #### Learning|知新
 I could use a quote API to imput the quotes' data, or create a parameter to hold the JSON string in ```<script>``` tag. 
 #### Questions|疑问

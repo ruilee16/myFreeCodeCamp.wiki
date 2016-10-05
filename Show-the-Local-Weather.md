@@ -9,7 +9,7 @@ Build a web page with a function of showing the local weatehr. Here are some exa
 #### Notes|思路
 html | javascript  | css
 ------------ | ------------- | ------------
-```<h1>title</h1>```| ```function getQuote(){}``` | 1.position
+```<h1>title</h1>```| using api to get weather datas | 1.position
 ```<div class="quoteContainer"></div>``` | ```var quotes=[{},{}...]``` | 2.backgroun-color changing and animation
 ```<button class="but" onclick="getQuote()"></button>``` |  | 3.
 ps:

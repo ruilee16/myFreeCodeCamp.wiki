@@ -14,8 +14,15 @@ html | javascript  | css
 ```<button class="but" onclick="getQuote()"></button>``` |  | 3.
 ps:
 1.using [local weather API](https://openweathermap.org/current#geo) to get the weather data。
+
+#### Review|温故
+* To fetch JSON from website(url), one could use jQuery ```$.getJSON(url,function(json){})```;
+
+
 #### Learning|知新
-I could use a quote API to imput the quotes' data, or create a parameter to hold the JSON string in ```<script>``` tag. 
+* Inorder to get the Geolocation from desktop, I should set the localhost. Here is the [detailed tutorial](http://miaowm5.github.io/RMMV-F1/page/01_11_08.html).
+
+
 #### Questions|疑问
 * ```$(document).ready()```。
 * 用jQuery写的函数可以放在html文件外部么？

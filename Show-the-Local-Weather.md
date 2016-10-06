@@ -22,6 +22,7 @@ ps:
 #### Learning|知新
 * Inorder to get the Geolocation from desktop, I should set the localhost. Here is the [detailed tutorial](http://miaowm5.github.io/RMMV-F1/page/01_11_08.html).
 * ```getCurrentPosition()``` and ```watchPosition()``` no longer work on insecure origins in chrome. To solve this problem, one could add "https://" in front of the url. Another way to do this is using a position API[http://ip-api.com/json](http://ip-api.com/json) to get the location. 
+* add the weather awesome icon in the page, using references from [https://erikflowers.github.io/weather-icons/](https://erikflowers.github.io/weather-icons/) or [https://erikflowers.github.io/weather-icons/](https://erikflowers.github.io/weather-icons/)
 
 
 #### Questions|疑问
